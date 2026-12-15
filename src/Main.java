@@ -6,7 +6,7 @@ public class Main {
     // Do not modify the method signature.
     public static WordleGame startGame(Scanner scanner) throws FileNotFoundException {
         int puzzleNum = 0;
-        System.out.println("Choose a puzzle: (Enter a number from 0 - 2315)");
+        System.out.println("Choose a puzzle: (Enter a number from 0 - 2314)");
         puzzleNum = scanner.nextInt();
         WordleGame game1 = new WordleGame(puzzleNum);
 
