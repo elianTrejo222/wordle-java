@@ -1,0 +1,9 @@
+# Compiled classes
+*.class
+out/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
